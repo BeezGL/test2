@@ -1,7 +1,12 @@
 body{
-    background-color: aqua;
+    background-color: grey;
 }
 
 p{
     color: wheat;
+}
+
+h1{
+    color: pink;
+    text-decoration: uppercase;
 }
